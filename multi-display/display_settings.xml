@@ -37,9 +37,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
 <config identifier="1" />
 <display
   name="port:17"
-  shouldShowIme="true"
-  shouldShowSystemDecors="true"
-  forcedDensity="120" />
+  shouldShowIme="true"/>
 <display
   name="port:33"
   shouldShowIme="true"
