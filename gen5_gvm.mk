@@ -798,10 +798,6 @@ endif
 # MUMD (Multi-User Multi-Display) Configuration
 # ============================================
 
-# Managed users permission
-PRODUCT_COPY_FILES += \
-    frameworks/native/data/etc/android.software.managed_users.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.managed_users.xml
-
 # IDC files for touch to wakeup function
 PRODUCT_COPY_FILES += \
     device/qcom/gen5_gvm/multi-display/input/Vendor_0eef_Product_0210.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/Vendor_0eef_Product_0210.idc \
