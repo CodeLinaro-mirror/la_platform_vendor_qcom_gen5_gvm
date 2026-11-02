@@ -56,6 +56,9 @@ ifeq ($(TARGET_SINGLE_TREE), true)
   AUDIO_FEATURE_ENABLED_SVA_MULTI_STAGE := true
 endif
 
+##Enabling ro.hardware.16kb_cpu_unsupported property in gen5_gvm to disable 16kb Pagesize for automotive targets.
+PRODUCT_PROPERTY_OVERRIDES += \
+       ro.hardware.16kb_cpu_unsupported=true
 PRODUCT_VENDOR_PROPERTIES += \
     ro.soc.manufacturer=$(PRODUCT_MANUFACTURER) \
 # Enable support for APEX updates
