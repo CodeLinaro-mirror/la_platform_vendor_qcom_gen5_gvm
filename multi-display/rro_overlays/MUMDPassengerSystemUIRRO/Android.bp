@@ -1,0 +1,8 @@
+runtime_resource_overlay {
+    name: "MUMDPassengerSystemUIRROGen5",
+    resource_dirs: ["res"],
+    certificate: "platform",
+    manifest: "AndroidManifest.xml",
+    soc_specific: true
+}
+
