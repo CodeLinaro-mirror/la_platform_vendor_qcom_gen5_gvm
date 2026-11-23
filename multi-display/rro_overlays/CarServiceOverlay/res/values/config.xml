@@ -84,6 +84,13 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
         <item>occupantZoneId=4,occupantType=REAR_PASSENGER,seatRow=2,seatSide=center</item>
     </string-array>
 
+    <string-array name="config_occupantZoneIdToRROMap" translatable="false">
+        <item>1;com.android.mumd.passenger.rro</item>
+        <item>2;com.android.mumd.passenger.rro</item>
+        <item>3;com.android.mumd.passenger.rro</item>
+        <item>4;com.android.mumd.passenger.rro</item>
+    </string-array>
+
     <!--
         Specifies configuration of displays in system telling its usage / type and assigned
         occupant.

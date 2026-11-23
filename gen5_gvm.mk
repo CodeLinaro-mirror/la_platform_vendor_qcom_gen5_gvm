@@ -806,7 +806,8 @@ PRODUCT_COPY_FILES += \
 
 # MUMD RRO overlays
 PRODUCT_PACKAGES += CarFrameworkResOverlayMultiDisplayRROGen5 \
-    CarServiceOverlayMultiDisplayRROGen5
+    CarServiceOverlayMultiDisplayRROGen5 \
+    MUMDPassengerSystemUIRROGen5
 
 # Enable MZ audio by default
 PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
